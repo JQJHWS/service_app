@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>政务服务平台</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="header-title">政务服务平台</h1>
+                <div class="header-actions">
+                    <span class="header-location"><i class="fas fa-map-marker-alt"></i> 北京市</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content" id="main-content">
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="#" class="nav-item active" data-page="home">
+                <i class="fas fa-home"></i>
+                <span>首页</span>
+            </a>
+            <a href="#" class="nav-item" data-page="services">
+                <i class="fas fa-th-large"></i>
+                <span>办事</span>
+            </a>
+            <a href="#" class="nav-item" data-page="messages">
+                <i class="fas fa-bell"></i>
+                <span>消息</span>
+                <span class="badge" id="message-badge">3</span>
+            </a>
+            <a href="#" class="nav-item" data-page="profile">
+                <i class="fas fa-user"></i>
+                <span>我的</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/pages/home.js"></script>
+    <script src="js/pages/services.js"></script>
+    <script src="js/pages/messages.js"></script>
+    <script src="js/pages/profile.js"></script>
+    <script src="js/pages/service-detail.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

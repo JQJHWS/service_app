@@ -1,0 +1,416 @@
+@media (max-width: 768px) {
+    .mobile-only {
+        display: flex;
+    }
+    
+    .desktop-only {
+        display: none !important;
+    }
+    
+    .header-content {
+        padding: 0 12px;
+    }
+    
+    .logo span {
+        display: none;
+    }
+    
+    .main-container {
+        flex-direction: column;
+    }
+    
+    .main-content {
+        padding: 12px;
+        padding-bottom: 80px;
+    }
+    
+    .service-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+    
+    .service-grid-item {
+        padding: 8px 4px;
+    }
+    
+    .service-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+    
+    .service-grid-item span {
+        font-size: 11px;
+    }
+    
+    .banner {
+        margin: 0 0 12px;
+        border-radius: var(--radius-md);
+    }
+    
+    .banner img {
+        height: 120px;
+    }
+    
+    .banner-title {
+        font-size: 14px;
+    }
+    
+    .banner-desc {
+        font-size: 11px;
+    }
+    
+    .section-title {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+    
+    .card {
+        border-radius: var(--radius-md);
+    }
+    
+    .card-body {
+        padding: 12px;
+    }
+    
+    .notice-item {
+        padding: 10px 12px;
+    }
+    
+    .notice-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+    
+    .notice-title {
+        font-size: 13px;
+    }
+    
+    .hot-service-card {
+        min-width: 120px;
+        padding: 12px;
+    }
+    
+    .hot-service-card .icon {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+    
+    .hot-service-card .title {
+        font-size: 13px;
+    }
+    
+    .hot-service-card .desc {
+        font-size: 11px;
+    }
+    
+    .profile-header {
+        padding: 20px 16px;
+    }
+    
+    .profile-avatar {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+    }
+    
+    .profile-name {
+        font-size: 16px;
+    }
+    
+    .profile-stats {
+        margin-top: 16px;
+        padding-top: 16px;
+    }
+    
+    .profile-stat-value {
+        font-size: 18px;
+    }
+    
+    .menu-group {
+        margin: 12px;
+    }
+    
+    .menu-item {
+        padding: 12px;
+    }
+    
+    .menu-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+    }
+    
+    .menu-text {
+        font-size: 13px;
+    }
+    
+    .detail-header {
+        padding: 16px;
+    }
+    
+    .detail-title {
+        font-size: 16px;
+    }
+    
+    .detail-section {
+        padding: 12px;
+        margin-top: 8px;
+    }
+    
+    .detail-section-title {
+        font-size: 14px;
+    }
+    
+    .detail-actions {
+        padding: 10px 12px;
+    }
+    
+    .detail-actions .btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+    
+    .message-item {
+        padding: 12px;
+    }
+    
+    .message-avatar {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+    
+    .message-title {
+        font-size: 14px;
+    }
+    
+    .message-text {
+        font-size: 12px;
+    }
+    
+    .application-card {
+        padding: 12px;
+        margin-bottom: 8px;
+    }
+    
+    .application-header {
+        margin-bottom: 8px;
+    }
+    
+    .application-title {
+        font-size: 14px;
+    }
+    
+    .application-meta {
+        font-size: 12px;
+    }
+    
+    .tabs {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .tabs::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .tab {
+        padding: 10px 16px;
+        white-space: nowrap;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px;
+    }
+    
+    .modal {
+        width: 95%;
+        margin: 10px;
+        max-height: 85vh;
+    }
+    
+    .modal-header {
+        padding: 12px 16px;
+    }
+    
+    .modal-body {
+        padding: 16px;
+    }
+    
+    .modal-footer {
+        padding: 12px 16px;
+        flex-direction: column;
+    }
+    
+    .modal-footer .btn {
+        width: 100%;
+    }
+    
+    .table {
+        font-size: 13px;
+    }
+    
+    .table th,
+    .table td {
+        padding: 10px 12px;
+    }
+    
+    .pagination {
+        flex-wrap: wrap;
+    }
+    
+    .pagination button {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+    
+    .search-box {
+        margin: 0 0 12px;
+        padding: 8px 12px;
+    }
+    
+    .search-box input {
+        font-size: 13px;
+    }
+    
+    .category-tabs {
+        padding: 0 8px;
+    }
+    
+    .category-tab {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    
+    .service-list-item {
+        padding: 12px;
+    }
+    
+    .service-list-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+    
+    .service-list-title {
+        font-size: 14px;
+    }
+    
+    .service-list-desc {
+        font-size: 12px;
+    }
+    
+    .appointment-card {
+        padding: 12px;
+        margin-bottom: 8px;
+    }
+    
+    .appointment-date {
+        font-size: 14px;
+    }
+    
+    .appointment-time {
+        font-size: 20px;
+    }
+    
+    .time-slots {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+    
+    .time-slot {
+        padding: 10px;
+        font-size: 13px;
+    }
+    
+    .consultation-card {
+        padding: 12px;
+        margin-bottom: 8px;
+    }
+    
+    .consultation-title {
+        font-size: 14px;
+    }
+    
+    .consultation-content {
+        font-size: 13px;
+    }
+    
+    .review-card {
+        padding: 12px;
+        margin-bottom: 8px;
+    }
+    
+    .review-header {
+        margin-bottom: 8px;
+    }
+    
+    .review-stars {
+        font-size: 14px;
+    }
+    
+    .review-content {
+        font-size: 13px;
+    }
+    
+    .chart-container {
+        height: 200px;
+    }
+    
+    .stat-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+    
+    .stat-card {
+        padding: 12px;
+    }
+    
+    .stat-value {
+        font-size: 20px;
+    }
+    
+    .stat-label {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 4px;
+    }
+    
+    .service-grid-item {
+        padding: 6px 2px;
+    }
+    
+    .service-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+        margin-bottom: 4px;
+    }
+    
+    .service-grid-item span {
+        font-size: 10px;
+    }
+    
+    .hot-service-card {
+        min-width: 100px;
+        padding: 10px;
+    }
+    
+    .time-slots {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stat-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+}

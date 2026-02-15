@@ -1,0 +1,390 @@
+@media (min-width: 769px) {
+    .main-content {
+        padding: 24px;
+    }
+    
+    .service-grid {
+        grid-template-columns: repeat(8, 1fr);
+        gap: 16px;
+    }
+    
+    .service-grid-item {
+        padding: 16px 8px;
+    }
+    
+    .service-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+    
+    .service-grid-item span {
+        font-size: 13px;
+    }
+    
+    .banner {
+        border-radius: var(--radius-lg);
+        margin-bottom: 24px;
+    }
+    
+    .banner img {
+        height: 200px;
+    }
+    
+    .banner-content {
+        padding: 24px;
+    }
+    
+    .banner-title {
+        font-size: 20px;
+    }
+    
+    .banner-desc {
+        font-size: 14px;
+    }
+    
+    .section {
+        margin-bottom: 24px;
+    }
+    
+    .section-title {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .card {
+        border-radius: var(--radius-lg);
+    }
+    
+    .card-body {
+        padding: 20px;
+    }
+    
+    .notice-item {
+        padding: 14px 20px;
+    }
+    
+    .notice-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+    
+    .notice-title {
+        font-size: 15px;
+    }
+    
+    .hot-services-scroll {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+    }
+    
+    .hot-service-card {
+        min-width: auto;
+    }
+    
+    .profile-header {
+        padding: 32px;
+    }
+    
+    .profile-avatar {
+        width: 80px;
+        height: 80px;
+        font-size: 32px;
+    }
+    
+    .profile-name {
+        font-size: 20px;
+    }
+    
+    .profile-stats {
+        margin-top: 24px;
+        padding-top: 24px;
+    }
+    
+    .profile-stat-value {
+        font-size: 24px;
+    }
+    
+    .menu-group {
+        margin: 24px;
+    }
+    
+    .menu-item {
+        padding: 14px 20px;
+    }
+    
+    .detail-header {
+        padding: 24px;
+    }
+    
+    .detail-title {
+        font-size: 20px;
+    }
+    
+    .detail-section {
+        padding: 20px;
+        margin-top: 16px;
+    }
+    
+    .detail-section-title {
+        font-size: 16px;
+    }
+    
+    .detail-actions {
+        padding: 16px 24px;
+    }
+    
+    .message-item {
+        padding: 16px 20px;
+    }
+    
+    .message-avatar {
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+    }
+    
+    .message-title {
+        font-size: 15px;
+    }
+    
+    .message-text {
+        font-size: 14px;
+    }
+    
+    .application-card {
+        padding: 20px;
+        margin-bottom: 16px;
+    }
+    
+    .application-header {
+        margin-bottom: 12px;
+    }
+    
+    .application-title {
+        font-size: 16px;
+    }
+    
+    .tabs {
+        border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    }
+    
+    .tab {
+        padding: 14px 24px;
+        font-size: 15px;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 12px 16px;
+        font-size: 15px;
+    }
+    
+    .table {
+        font-size: 14px;
+    }
+    
+    .table th,
+    .table td {
+        padding: 14px 20px;
+    }
+    
+    .time-slots {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 12px;
+    }
+    
+    .time-slot {
+        padding: 14px;
+        font-size: 14px;
+    }
+    
+    .chart-container {
+        height: 300px;
+    }
+    
+    .stat-cards {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+    }
+    
+    .stat-card {
+        padding: 20px;
+    }
+    
+    .stat-value {
+        font-size: 28px;
+    }
+    
+    .stat-label {
+        font-size: 14px;
+    }
+    
+    .content-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 24px;
+    }
+    
+    .page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 24px;
+    }
+    
+    .page-title {
+        font-size: 24px;
+        font-weight: 600;
+    }
+    
+    .filter-bar {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+    
+    .filter-bar select,
+    .filter-bar input {
+        padding: 8px 16px;
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-md);
+        font-size: 14px;
+    }
+    
+    .service-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .service-list-item {
+        padding: 20px;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--border-color);
+        transition: var(--transition);
+    }
+    
+    .service-list-item:hover {
+        border-color: var(--primary-color);
+        box-shadow: var(--shadow-md);
+    }
+    
+    .appointment-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .appointment-card {
+        padding: 20px;
+    }
+    
+    .consultation-form {
+        max-width: 600px;
+    }
+    
+    .review-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .review-card {
+        padding: 20px;
+    }
+    
+    .hot-services-sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .sidebar-service-item {
+        display: flex;
+        align-items: center;
+        padding: 10px 12px;
+        border-radius: var(--radius-md);
+        text-decoration: none;
+        color: var(--text-primary);
+        transition: var(--transition);
+    }
+    
+    .sidebar-service-item:hover {
+        background: var(--bg-secondary);
+        color: var(--primary-color);
+    }
+    
+    .sidebar-service-item i {
+        width: 32px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--radius-md);
+        margin-right: 12px;
+        font-size: 14px;
+    }
+    
+    .sidebar-service-item span {
+        font-size: 13px;
+    }
+    
+    .admin-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+    
+    .admin-card {
+        background: var(--bg-primary);
+        border-radius: var(--radius-lg);
+        padding: 24px;
+    }
+    
+    .admin-card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+    
+    .admin-card-title {
+        font-size: 16px;
+        font-weight: 600;
+    }
+}
+
+@media (min-width: 1200px) {
+    .service-grid {
+        grid-template-columns: repeat(8, 1fr);
+    }
+    
+    .hot-services-scroll {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .service-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .appointment-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .review-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .stat-cards {
+        grid-template-columns: repeat(5, 1fr);
+    }
+    
+    .admin-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

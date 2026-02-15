@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>政务服务平台 - 管理后台</title>
+    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="stylesheet" href="/css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="admin-app">
+        <aside class="admin-sidebar">
+            <div class="admin-logo">
+                <i class="fas fa-landmark"></i>
+                <span>管理后台</span>
+            </div>
+            <nav class="admin-nav">
+                <a href="#" class="admin-nav-item active" data-page="dashboard">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>数据概览</span>
+                </a>
+                <a href="#" class="admin-nav-item" data-page="applications">
+                    <i class="fas fa-file-alt"></i>
+                    <span>办件管理</span>
+                </a>
+                <a href="#" class="admin-nav-item" data-page="appointments">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>预约管理</span>
+                </a>
+                <a href="#" class="admin-nav-item" data-page="services">
+                    <i class="fas fa-th-large"></i>
+                    <span>服务管理</span>
+                </a>
+                <a href="#" class="admin-nav-item" data-page="users">
+                    <i class="fas fa-users"></i>
+                    <span>用户管理</span>
+                </a>
+                <a href="#" class="admin-nav-item" data-page="notices">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>公告管理</span>
+                </a>
+                <a href="#" class="admin-nav-item" data-page="consultations">
+                    <i class="fas fa-question-circle"></i>
+                    <span>咨询管理</span>
+                </a>
+            </nav>
+            <div class="admin-sidebar-footer">
+                <a href="/" class="admin-nav-item">
+                    <i class="fas fa-external-link-alt"></i>
+                    <span>访问前台</span>
+                </a>
+                <a href="#" class="admin-nav-item" onclick="AdminApp.logout()">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>退出登录</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+            <header class="admin-header">
+                <div class="admin-header-left">
+                    <button class="menu-toggle" onclick="AdminApp.toggleSidebar()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1 class="admin-page-title" id="page-title">数据概览</h1>
+                </div>
+                <div class="admin-header-right">
+                    <span class="admin-user">
+                        <i class="fas fa-user-circle"></i>
+                        <span id="admin-name">管理员</span>
+                    </span>
+                </div>
+            </header>
+
+            <div class="admin-content" id="admin-content">
+                <div class="loading"></div>
+            </div>
+        </main>
+    </div>
+
+    <div id="modal-container"></div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/store.js"></script>
+    <script src="/js/components/modal.js"></script>
+    <script src="/js/components/toast.js"></script>
+    <script src="/js/admin/app.js"></script>
+    <script src="/js/admin/dashboard.js"></script>
+    <script src="/js/admin/applications.js"></script>
+    <script src="/js/admin/appointments.js"></script>
+    <script src="/js/admin/services.js"></script>
+    <script src="/js/admin/users.js"></script>
+</body>
+</html>
